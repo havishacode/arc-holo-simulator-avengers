@@ -1,0 +1,21 @@
+{
+  "name": "arc-holo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "ARC HOLO — a hand-controlled holographic archive of Avengers components (MediaPipe + Three.js)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --open",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup": "node scripts/setup.mjs",
+    "postinstall": "node scripts/setup.mjs"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "0.10.14",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
